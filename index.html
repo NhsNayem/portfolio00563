@@ -31,6 +31,7 @@
                     <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
                     <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
                     <li class="nav-item"><a class="nav-link" href="service.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#training-certifications">Training</a></li>
                     <li class="nav-item ms-lg-3"><a class="btn btn-primary" href="contact.html">Contact</a></li>
                 </ul>
             </div>
@@ -186,6 +187,58 @@
                 </div>
             </div>
         </section>
+        <!-- Training and certifications: cards open a shared Bootstrap modal with editable details. -->
+        <section class="section-pad" id="training-certifications">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <p class="eyebrow">Learning Journey</p>
+                    <h2 class="section-title display-5">Training & Certifications</h2>
+                    <p class="muted mb-0">Professional training and courses that support my development skills.</p>
+                </div>
+                <p class="placeholder-note mb-4">Replace the sample programs below with your actual training, institution, completion dates and credential links.</p>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card-dark p-4 certification-card">
+                            <div class="icon-box mb-4"><i class="bi bi-award"></i></div>
+                            <p class="small text-uppercase text-warning mb-2">Web Development</p>
+                            <h3 class="h4">Responsive Web Development</h3>
+                            <p class="muted">Training provider</p>
+                            <button type="button" class="btn btn-primary mt-2" data-bs-toggle="modal"
+                                data-bs-target="#certificationModal" data-title="Responsive Web Development"
+                                data-provider="Training provider" data-date="Completion date"
+                                data-description="Responsive web development training covering semantic HTML, modern CSS, responsive layouts and accessibility fundamentals."
+                                data-credential="#">View certificate</button>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card-dark p-4 certification-card">
+                            <div class="icon-box mb-4"><i class="bi bi-braces"></i></div>
+                            <p class="small text-uppercase text-warning mb-2">JavaScript</p>
+                            <h3 class="h4">JavaScript Fundamentals</h3>
+                            <p class="muted">Training provider</p>
+                            <button type="button" class="btn btn-primary mt-2" data-bs-toggle="modal"
+                                data-bs-target="#certificationModal" data-title="JavaScript Fundamentals"
+                                data-provider="Training provider" data-date="Completion date"
+                                data-description="JavaScript training covering language fundamentals, DOM interaction, events and practical front-end logic."
+                                data-credential="#">View certificate</button>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card-dark p-4 certification-card">
+                            <div class="icon-box mb-4"><i class="bi bi-palette"></i></div>
+                            <p class="small text-uppercase text-warning mb-2">UI/UX Design</p>
+                            <h3 class="h4">UI/UX Design Training</h3>
+                            <p class="muted">Training provider</p>
+                            <button type="button" class="btn btn-primary mt-2" data-bs-toggle="modal"
+                                data-bs-target="#certificationModal" data-title="UI/UX Design Training"
+                                data-provider="Training provider" data-date="Completion date"
+                                data-description="UI/UX training covering user-centered design, wireframes, interface structure, responsive patterns and usability."
+                                data-credential="#">View certificate</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
         <!-- Testimonials: sample cards are placeholders until real feedback is supplied. -->
         <section class="section-pad">
             <div class="container">
@@ -238,6 +291,28 @@
             <hr class="border-secondary"><small class="muted">© 2026 MD. Nayem. All rights reserved.</small>
         </div>
     </footer>
+    <!-- Shared certification details modal populated by the training card buttons. -->
+    <div class="modal fade" id="certificationModal" tabindex="-1" aria-labelledby="certificationModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="certificationModalLabel">Certification Details</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="eyebrow mb-2" data-cert-provider></p>
+                    <h3 class="h4" data-cert-title></h3>
+                    <p class="muted" data-cert-description></p>
+                    <p class="mb-0"><strong>Completion:</strong> <span data-cert-date></span></p>
+                </div>
+                <div class="modal-footer">
+                    <a class="btn btn-primary" data-cert-credential href="#">Open credential</a>
+                    <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
     <button class="back-to-top btn btn-primary" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
     <!-- Bootstrap supplies the mobile menu and carousel behavior. main.js supplies this site's custom behavior. -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>

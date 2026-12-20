@@ -39,4 +39,22 @@ document.addEventListener("DOMContentLoaded", () => {
     topButton?.addEventListener("click", () => {
         window.scrollTo({ top: 0, behavior: "smooth" });
     });
+
+    // Populates the shared training and certification modal from each card button.
+    const certificationModal = document.querySelector("#certificationModal");
+    certificationModal?.addEventListener("show.bs.modal", event => {
+        const trigger = event.relatedTarget;
+
+        if (!trigger) {
+            return;
+        }
+
+        const title = trigger.dataset.title || "Certification";
+        certificationModal.querySelector("[data-cert-title]").textContent = title;
+        certificationModal.querySelector("[data-cert-provider]").textContent = trigger.dataset.provider || "";
+        certificationModal.querySelector("[data-cert-description]").textContent = trigger.dataset.description || "";
+        certificationModal.querySelector("[data-cert-date]").textContent = trigger.dataset.date || "";
+        certificationModal.querySelector("[data-cert-credential]").href = trigger.dataset.credential || "#";
+        certificationModal.querySelector("#certificationModalLabel").textContent = title;
+    });
 });
