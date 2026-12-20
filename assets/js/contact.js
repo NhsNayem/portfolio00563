@@ -62,7 +62,7 @@ document.addEventListener("DOMContentLoaded", () => {
             form.reset();
             form.classList.remove("was-validated");
         } catch {
-            status.textContent = "The message could not be submitted. Please email nayem@GMAIL.COM directly.";
+            status.textContent = "The message could not be submitted. Please email nayem@gmail.com directly.";
             status.className = "alert alert-danger mt-3";
         }
     });
