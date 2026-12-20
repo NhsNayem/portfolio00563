@@ -1,1 +1,7 @@
-document.addEventListener("DOMContentLoaded",()=>{document.querySelectorAll("[data-placeholder-edit]").forEach(el=>el.setAttribute("title","Editable placeholder"));});
+// Runs after the portfolio HTML is loaded.
+document.addEventListener("DOMContentLoaded", () => {
+    // Finds every editable placeholder and adds a browser tooltip when hovered.
+    document.querySelectorAll("[data-placeholder-edit]").forEach(element => {
+        element.setAttribute("title", "Editable placeholder");
+    });
+});
